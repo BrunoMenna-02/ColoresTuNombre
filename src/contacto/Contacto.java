@@ -24,6 +24,10 @@ public class Contacto {
         return email;
     }
 
+    public String toDataString() {
+        return name + ";" + phone + ";" + email;
+    }
+
     @Override
     public String toString() {
         return name + "-" + phone + "-" + email;
